@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ləziz Dad Şirniyyat Evi — Sumqayıt</title>
-<meta name="description" content="Sifarişlə tortlar və şirniyyatlar. Sumqayıtda iki filial: H. Əliyev prospekti və 8-ci mkr, Bakı küçəsi.">
+<meta name="description" content="Tortunuzu özünüz qurun: mərtəbə, dad, krem, bəzək. Sumqayıtda iki filial.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -12,65 +12,78 @@
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:Nunito,sans-serif;line-height:1.6}
 .demo{background:var(--choc);color:#fff;text-align:center;font-size:.8rem;padding:6px 16px}
-.w{max-width:1000px;margin:0 auto;padding:0 16px}
-header{padding:18px 0}header .w{display:flex;justify-content:space-between;align-items:center}
+.w{max-width:1040px;margin:0 auto;padding:0 16px}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
 .logo{font-family:Fredoka,sans-serif;font-weight:700;font-size:1.6rem;color:var(--choc)}.logo span{color:var(--berry)}
-.pill{background:var(--berry);color:#fff;border-radius:999px;padding:10px 18px;text-decoration:none;font-weight:700}
-.hero{background:var(--cream);border-radius:0 0 48px 48px;padding:56px 0 72px;text-align:center;position:relative;overflow:hidden}
-.hero .cake{font-size:5rem;display:inline-block;animation:bob 3s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-10px) rotate(-4deg)}}
-@media(prefers-reduced-motion:reduce){.hero .cake{animation:none}}
-.hero h1{font-family:Fredoka,sans-serif;font-size:clamp(2.2rem,7vw,3.8rem);color:var(--choc);line-height:1.1;margin:12px 0}
-.hero p{max-width:540px;margin:0 auto 26px;color:var(--muted);font-size:1.1rem}
-.sprinkles{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(var(--berry) 2px,transparent 3px),radial-gradient(#f2b632 2px,transparent 3px),radial-gradient(#5bb7a8 2px,transparent 3px);background-size:90px 90px,130px 130px,110px 110px;background-position:10px 20px,60px 70px,30px 100px;opacity:.35}
-section{padding:56px 0}
-h2{font-family:Fredoka,sans-serif;font-size:2rem;color:var(--choc);text-align:center;margin-bottom:28px}
-.tags{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.tags span{background:var(--card);border:2px dashed var(--berry);border-radius:999px;padding:10px 18px;font-weight:700}
-.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.br{background:var(--card);border-radius:28px;padding:28px;box-shadow:0 8px 0 var(--cream)}
-.br h3{font-family:Fredoka,sans-serif;font-size:1.4rem;color:var(--berry)}
-.br p{color:var(--muted);margin:6px 0 18px}
-.br a{display:inline-block;background:var(--choc);color:#fff;border-radius:16px;padding:10px 16px;text-decoration:none;font-weight:700;margin-right:8px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s}
-.steps div{text-align:center;padding:12px}
-.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;margin:0 auto 10px;border-radius:50%;background:var(--berry);color:#fff;font-family:Fredoka,sans-serif;font-size:1.4rem}
-footer{text-align:center;color:var(--muted);padding:28px 16px;font-size:.85rem}
+.pill{background:var(--berry);color:#fff;border-radius:999px;padding:10px 18px;text-decoration:none;font-weight:700;border:0;font:inherit;font-weight:700;cursor:pointer}
+.intro{text-align:center;padding:24px 0 8px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(2rem,6vw,3.4rem);color:var(--choc);line-height:1.1}
+.intro p{color:var(--muted);font-size:1.1rem;margin-top:8px}
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:32px 0 56px;align-items:start}
+@media(max-width:800px){.studio{grid-template-columns:1fr}}
+.stage{background:var(--cream);border-radius:36px;min-height:420px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:30px 20px 40px;position:sticky;top:12px}
+@media(max-width:800px){.stage{position:relative;min-height:340px}}
+.topper{font-size:3rem;margin-bottom:-6px;transition:.3s}
+.tier{border-radius:14px 14px 8px 8px;position:relative;transition:all .35s;box-shadow:inset 0 -10px 0 #0000001a}
+.tier::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;border-radius:14px 14px 50% 50%/14px 14px 16px 16px;background:var(--frost)}
+.plate{width:300px;max-width:90%;height:16px;background:#d9d2c5;border-radius:50%;margin-top:-4px}
+.label{margin-top:16px;font-family:Fredoka,sans-serif;color:var(--choc);font-size:1.1rem;text-align:center}
+.panel{background:var(--card);border-radius:28px;padding:24px;box-shadow:0 8px 0 var(--cream)}
+.panel h3{font-family:Fredoka,sans-serif;color:var(--berry);margin:14px 0 8px}
+.panel h3:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-weight:700;border:2px solid var(--cream);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+.chips button[aria-pressed=true]{border-color:var(--berry);background:var(--berry);color:#fff}
+.panel textarea{width:100%;font:inherit;border:2px solid var(--cream);border-radius:14px;padding:10px;background:var(--bg);color:var(--ink);min-height:60px}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding-bottom:48px}
+.br{background:var(--card);border-radius:24px;padding:22px;border:3px dashed var(--berry)}
+.br h3{font-family:Fredoka,sans-serif;color:var(--choc)}
+.br a{color:var(--berry);font-weight:700}
+footer{text-align:center;color:var(--muted);padding:24px 16px;font-size:.85rem}
 </style>
 </head>
 <body>
 <div class="demo">Nümunə (demo) səhifə — sahibinə təklif üçün hazırlanıb</div>
-<header><div class="w"><div class="logo">Ləziz <span>Dad</span> 🍰</div><a class="pill" href="tel:+994507733020">Sifariş et</a></div></header>
-<section class="hero">
-<div class="sprinkles"></div>
-<div class="w" style="position:relative">
-<div class="cake">🎂</div>
-<h1>Hər bayramın ən<br>şirin hissəsi</h1>
-<p>Ad günü, toy, nişan və uşaq tortları — sizin istəyinizə uyğun, sevgi ilə bişirilir.</p>
-<a class="pill" href="#filiallar">Filiallarımız</a>
+<header><div class="w"><div class="logo">Ləziz <span>Dad</span></div><a class="pill" href="#filiallar">Filiallar</a></div></header>
+<main class="w">
+<div class="intro"><h1>Tortunuzu özünüz qurun 🎂</h1><p>Seçin, baxın, göndərin — qalanını biz bişirək.</p></div>
+<div class="studio">
+<div class="stage" aria-live="polite"><div class="topper" id="top">🕯️</div><div id="cake"></div><div class="plate"></div><div class="label" id="lbl"></div></div>
+<div class="panel">
+<h3>Münasibət</h3><div class="chips" data-k="occ"></div>
+<h3>Mərtəbə</h3><div class="chips" data-k="tiers"></div>
+<h3>Biskvit dadı</h3><div class="chips" data-k="flav"></div>
+<h3>Krem rəngi</h3><div class="chips" data-k="frost"></div>
+<h3>Bəzək</h3><div class="chips" data-k="top"></div>
+<h3>Filial</h3><div class="chips" data-k="br"></div>
+<h3>Üzərinə yazı</h3><textarea id="txt" placeholder="Məs: Ad günün mübarək, Leyla!"></textarea>
+<p style="margin-top:16px"><a class="pill" id="go" href="#">WhatsApp-da sifariş et →</a></p>
 </div>
-</section>
-<main>
-<section class="w">
-<h2>Nə bişiririk?</h2>
-<div class="tags"><span>🎂 Ad günü tortları</span><span>💍 Toy və nişan tortları</span><span>🧸 Uşaq tortları</span><span>🧁 Kekslər</span><span>🍪 Paxlava və şəkərbura</span><span>🎁 Xonçalar</span></div>
-</section>
-<section class="w">
-<h2>Necə sifariş verim?</h2>
-<div class="steps">
-<div><b>Zəng edin</b><br>və ya WhatsApp-a yazın</div>
-<div><b>Dizaynı seçin</b><br>şəkil göndərin və ya birlikdə düşünək</div>
-<div><b>Hazır tortu</b><br>gəlib götürün</div>
 </div>
-</section>
-<section id="filiallar" class="w">
-<h2>Filiallarımız</h2>
-<div class="branches">
-<div class="br"><h3>📍 Heydər Əliyev prospekti</h3><p>1 nömrəli məktəbin yanı</p><a href="tel:+994507733020">050 773 30 20</a><a href="https://wa.me/994507733020">WhatsApp</a></div>
-<div class="br"><h3>📍 8-ci mikrorayon</h3><p>Bakı küçəsi</p><a href="tel:+994702533020">070 253 30 20</a><a href="https://wa.me/994702533020">WhatsApp</a></div>
+<div id="filiallar" class="branches">
+<div class="br"><h3>📍 Heydər Əliyev prospekti</h3><p>1 nömrəli məktəbin yanı</p><a href="tel:+994507733020">050 773 30 20</a></div>
+<div class="br"><h3>📍 8-ci mikrorayon, Bakı küçəsi</h3><p>&nbsp;</p><a href="tel:+994702533020">070 253 30 20</a></div>
 </div>
-</section>
 </main>
 <footer>© 2026 Ləziz Dad Şirniyyat Evi · Sumqayıt</footer>
+<script>
+const O={occ:["Ad günü","Uşaq","Nişan","Toy","Yubiley"],tiers:["1","2","3"],
+flav:{"Şokolad":"#6b3e26","Vanil":"#f3d9a4","Qırmızı məxmər":"#a8243a","Karamel":"#c98a4b"},
+frost:{"Ağ":"#fffaf2","Çəhrayı":"#f7b6c8","Mavi":"#b8dcf5","Şokolad":"#5a3220","Nanə":"#bfe8d4"},
+top:{"Şam":"🕯️","Çiyələk":"🍓","Ürək":"💖","Oyuncaq ayı":"🧸","Taxt":"👑"},
+br:{"H. Əliyev pr.":"994507733020","8-ci mkr":"994702533020"}};
+const S={occ:"Ad günü",tiers:"2",flav:"Şokolad",frost:"Ağ",top:"Şam",br:"H. Əliyev pr."};
+document.querySelectorAll('.chips').forEach(el=>{const k=el.dataset.k,opts=Array.isArray(O[k])?O[k]:Object.keys(O[k]);
+opts.forEach(o=>{const b=document.createElement('button');b.textContent=(k==='top'?O.top[o]+' ':'')+o;b.onclick=()=>{S[k]=o;draw()};b.dataset.v=o;el.appendChild(b)})});
+function draw(){document.querySelectorAll('.chips').forEach(el=>[...el.children].forEach(b=>b.setAttribute('aria-pressed',S[el.dataset.k]===b.dataset.v)));
+const n=+S.tiers,cake=document.getElementById('cake');cake.innerHTML='';cake.style.cssText='display:flex;flex-direction:column;align-items:center';
+for(let i=1;i<=n;i++){const t=document.createElement('div');t.className='tier';const w=Math.min(300,120+i*60);t.style.cssText=`width:${w}px;max-width:${80+i*6}vw;height:${70}px;background:${O.flav[S.flav]};--frost:${O.frost[S.frost]}`;cake.appendChild(t)}
+document.getElementById('top').textContent=O.top[S.top];
+const txt=document.getElementById('txt').value.trim();
+document.getElementById('lbl').textContent=`${S.tiers} mərtəbəli ${S.flav.toLowerCase()} tort${txt?' · “'+txt+'”':''}`;
+const m=`Salam! Tort sifarişi:\n• Münasibət: ${S.occ}\n• Mərtəbə: ${S.tiers}\n• Dad: ${S.flav}\n• Krem: ${S.frost}\n• Bəzək: ${S.top}${txt?'\n• Yazı: '+txt:''}\nTarix və ölçünü dəqiqləşdirək.`;
+document.getElementById('go').href='https://wa.me/'+O.br[S.br]+'?text='+encodeURIComponent(m)}
+document.getElementById('txt').oninput=draw;draw();
+</script>
 </body>
 </html>

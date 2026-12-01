@@ -3,70 +3,82 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zəhra Gözəllik Salonu — Sumqayıt</title>
-<meta name="description" content="Saç, makiyaj, manikür və gəlin xidmətləri. Səməd Vurğun 387, Sumqayıt.">
+<meta name="description" content="Saç rəngi, makiyaj, manikür və gəlin xidmətləri. Səməd Vurğun 387, Sumqayıt.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,800;1,500&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b0b0b;--ink:#efe9df;--muted:#a39d93;--gold:#c9a96e;--line:#2a2722}
-:root[data-theme="light"]{--bg:#f7f3ec;--ink:#1a1814;--muted:#6b655b;--gold:#9a7a3e;--line:#ddd5c6}
+:root{--bg:#0b0b0b;--ink:#efe9df;--muted:#a39d93;--gold:#c9a96e;--line:#2a2722;--hair:#3b2219}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:Montserrat,sans-serif;font-weight:300;line-height:1.8}
 .demo{text-align:center;font-size:.72rem;padding:6px 16px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--line)}
-.w{max-width:1000px;margin:0 auto;padding:0 16px}
-header{text-align:center;padding:40px 16px 0}
-.mono{display:inline-grid;place-items:center;width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;font-family:"Playfair Display",serif;font-size:1.8rem;color:var(--gold)}
-.name{letter-spacing:.5em;text-transform:uppercase;font-size:.85rem;margin-top:12px}
-.hero{text-align:center;padding:80px 16px 96px}
-.hero h1{font-family:"Playfair Display",serif;font-weight:500;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.1}
-.hero h1 i{color:var(--gold)}
-.hero p{color:var(--muted);max-width:480px;margin:24px auto 36px;letter-spacing:.03em}
-.btn{display:inline-block;padding:14px 34px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;letter-spacing:.25em;text-transform:uppercase;font-size:.75rem;font-weight:500;transition:.3s}
-.btn:hover{background:var(--gold);color:var(--bg)}
-.line{width:1px;height:80px;background:var(--gold);margin:0 auto}
-section{padding:72px 0}
-.label{text-align:center;color:var(--gold);letter-spacing:.4em;text-transform:uppercase;font-size:.75rem}
-h2{font-family:"Playfair Display",serif;font-weight:500;font-size:2.4rem;text-align:center;margin:8px 0 40px}
-.price{max-width:640px;margin:0 auto}
-.price div{display:flex;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
-.price h3{font-family:"Playfair Display",serif;font-weight:500;font-size:1.25rem;white-space:nowrap}
-.price .dots{flex:1;border-bottom:1px dotted var(--muted);transform:translateY(-6px)}
-.price span{color:var(--muted);font-size:.85rem;white-space:nowrap}
-.note{text-align:center;color:var(--muted);font-size:.8rem;margin-top:16px}
-.visit{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
-@media(max-width:700px){.visit{grid-template-columns:1fr}}
-.visit .info{padding:40px}
-.visit dt{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;margin-top:18px}
-.visit dd{font-family:"Playfair Display",serif;font-size:1.2rem}
-.visit iframe{width:100%;height:100%;min-height:300px;border:0;filter:grayscale(1) contrast(1.1)}
-footer{text-align:center;padding:40px 16px;color:var(--muted);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase}
+.w{max-width:1080px;margin:0 auto;padding:0 16px}
+.mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding:18px 16px;max-width:1080px;margin:0 auto;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.title{text-align:center;padding:32px 16px 0}
+.title h1{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(4rem,18vw,11rem);line-height:.85;letter-spacing:-.03em}
+.title h1 i{font-weight:500;color:var(--gold)}
+.title p{letter-spacing:.5em;text-transform:uppercase;font-size:.75rem;color:var(--muted);margin-top:14px}
+.issue{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:56px 16px;max-width:1080px;margin:0 auto;border-bottom:1px solid var(--line)}
+@media(max-width:780px){.issue{grid-template-columns:1fr}}
+.kicker{color:var(--gold);letter-spacing:.4em;text-transform:uppercase;font-size:.7rem}
+.issue h2{font-family:"Playfair Display",serif;font-weight:500;font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:10px 0 18px}
+.issue .drop::first-letter{font-family:"Playfair Display",serif;float:left;font-size:4rem;line-height:.8;padding:6px 10px 0 0;color:var(--gold)}
+.mirror{border:1px solid var(--gold);border-radius:200px 200px 8px 8px;padding:24px;text-align:center;background:radial-gradient(circle at 50% 30%,#1c1a17,#0b0b0b 70%)}
+.mirror svg{width:100%;max-width:260px}
+#hair{transition:fill .5s}
+.sw{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}
+.sw button{width:34px;height:34px;border-radius:50%;border:1px solid #fff3;cursor:pointer}
+.sw button[aria-pressed=true]{outline:1px solid var(--gold);outline-offset:3px}
+.cname{font-family:"Playfair Display",serif;font-style:italic;font-size:1.3rem;margin-top:8px}
+.menu{padding:56px 16px;max-width:1080px;margin:0 auto;columns:2 320px;column-gap:48px}
+.menu h3{font-family:"Playfair Display",serif;font-weight:500;font-size:1.3rem;break-after:avoid}
+.menu div{break-inside:avoid;padding:14px 0;border-bottom:1px solid var(--line)}
+.menu p{color:var(--muted);font-size:.9rem}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+@media(max-width:780px){.book{grid-template-columns:1fr}}
+.book .info{padding:48px 24px}
+.book dt{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;margin-top:18px}
+.book dd{font-family:"Playfair Display",serif;font-size:1.2rem}
+.book iframe{width:100%;height:100%;min-height:300px;border:0;filter:grayscale(1) invert(.9) contrast(.9)}
+footer{text-align:center;padding:32px 16px;color:var(--muted);font-size:.7rem;letter-spacing:.3em;text-transform:uppercase}
 </style>
 </head>
 <body>
 <div class="demo">Nümunə (demo) səhifə — sahibinə təklif üçün</div>
-<header><div class="mono">Z</div><div class="name">Zəhra · gözəllik salonu</div></header>
+<div class="mast"><span>Sumqayıt</span><span>Səməd Vurğun 387</span></div>
+<header class="title"><h1>Zəh<i>ra</i></h1><p>Gözəllik salonu</p></header>
 <main>
-<section class="hero">
-<h1>Gözəlliyiniz<br><i>bizim sənətimizdir</i></h1>
-<p>Saç, makiyaj, dırnaq və gəlin xidmətləri — Sumqayıtın mərkəzində, rahat və zərif mühitdə.</p>
-<a class="btn" href="#unvan">Növbə götür</a>
-</section>
-<div class="line"></div>
-<section class="w">
-<div class="label">Xidmətlər</div>
-<h2>Sizin üçün</h2>
-<div class="price">
-<div><h3>Saç kəsimi və ukladka</h3><i class="dots"></i><span>qiymət soruşun</span></div>
-<div><h3>Saç boyası və melirovka</h3><i class="dots"></i><span>qiymət soruşun</span></div>
-<div><h3>Peşəkar makiyaj</h3><i class="dots"></i><span>qiymət soruşun</span></div>
-<div><h3>Manikür və pedikür</h3><i class="dots"></i><span>qiymət soruşun</span></div>
-<div><h3>Gəlin paketi</h3><i class="dots"></i><span>qiymət soruşun</span></div>
+<section class="issue">
+<div>
+<div class="kicker">Bu mövsüm</div>
+<h2>Yeni saç rəngi sizə necə yaraşar?</h2>
+<p class="drop">Rəng seçimi saç kəsimindən də çox şey dəyişir. Güzgüdə sınayın — sonra salonda ustamızla birlikdə dərinin tonuna və saçın vəziyyətinə uyğun ən doğru çaları seçək. İlk məsləhət pulsuzdur.</p>
 </div>
-<p class="note">Xidmət siyahısı və qiymətlər salonla birlikdə dəqiqləşdiriləcək.</p>
+<div class="mirror">
+<svg viewBox="0 0 200 220" aria-label="Saç rəngi nümunəsi">
+<path id="hair" d="M100 18c-48 0-70 36-68 84 1 30-6 62-20 92 30 8 50-4 56-22 8 10 20 14 32 14s24-4 32-14c6 18 26 30 56 22-14-30-21-62-20-92 2-48-20-84-68-84z" fill="#3b2219"/>
+<ellipse cx="100" cy="98" rx="40" ry="48" fill="#e8c4a8"/>
+<path d="M60 80c10-30 40-44 70-36 14 4 22 14 12 22-20-14-56-8-82 14z" id="fringe" fill="currentColor" style="color:#3b2219"/>
+<path d="M85 118q15 10 30 0" stroke="#b5655a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="84" cy="96" r="3" fill="#2b1d16"/><circle cx="116" cy="96" r="3" fill="#2b1d16"/>
+<path d="M70 210c4-30 18-44 30-44s26 14 30 44z" fill="#c9a96e"/>
+</svg>
+<div class="cname" id="cn">Şokolad qəhvəyi</div>
+<div class="sw" id="sw"></div>
+</div>
 </section>
-<section id="unvan" class="w">
-<div class="visit">
+<section class="menu">
+<div class="kicker" style="margin-bottom:12px">Xidmətlər</div>
+<div><h3>Saç kəsimi və ukladka</h3><p>Üz formasına uyğun kəsim, gündəlik və axşam ukladkası.</p></div>
+<div><h3>Boya, melirovka, balayaj</h3><p>Təbii keçidlər və parlaq çalar.</p></div>
+<div><h3>Peşəkar makiyaj</h3><p>Gündüz, axşam və foto çəkiliş üçün.</p></div>
+<div><h3>Manikür və pedikür</h3><p>Klassik, aparat, gel-lak.</p></div>
+<div><h3>Gəlin paketi</h3><p>Sınaq görüşü, saç düzümü və makiyaj.</p></div>
+<div><h3>Qaş və kirpik</h3><p>Dizayn, boyama, laminasiya.</p></div>
+<p style="margin-top:16px;font-size:.8rem">Xidmət siyahısı və qiymətlər salonla birlikdə dəqiqləşdiriləcək.</p>
+</section>
+<section class="book">
 <div class="info">
-<div class="label" style="text-align:left">Ziyarət</div>
+<div class="kicker">Ziyarət</div>
 <dl>
 <dt>Ünvan</dt><dd>Səməd Vurğun küçəsi 387, Sumqayıt</dd>
 <dt>Telefon</dt><dd>— əlavə ediləcək —</dd>
@@ -74,9 +86,14 @@ footer{text-align:center;padding:40px 16px;color:var(--muted);font-size:.75rem;l
 </dl>
 </div>
 <iframe loading="lazy" title="Xəritə" src="https://maps.google.com/maps?q=S%C9%99m%C9%99d%20Vur%C4%9Fun%20387%2C%20Sumqay%C4%B1t&output=embed"></iframe>
-</div>
 </section>
 </main>
 <footer>© 2026 Zəhra gözəllik salonu</footer>
+<script>
+const C=[["Şokolad qəhvəyi","#3b2219"],["Qara","#141010"],["Karamel","#9a5a2c"],["Bal sarışın","#d6a85e"],["Mis","#b5532b"],["Burqundi","#5e1a26"],["Kül sarışın","#c9c0ae"]];
+const sw=document.getElementById('sw');
+C.forEach(([n,h])=>{const b=document.createElement('button');b.style.background=h;b.setAttribute('aria-label',n);b.onclick=()=>{document.getElementById('hair').setAttribute('fill',h);document.getElementById('fringe').style.color=h;document.getElementById('cn').textContent=n;[...sw.children].forEach(x=>x.setAttribute('aria-pressed',x===b))};sw.appendChild(b)});
+sw.firstChild.setAttribute('aria-pressed',true);
+</script>
 </body>
 </html>

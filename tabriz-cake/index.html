@@ -3,68 +3,103 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tabriz Cake — Sumqayıt</title>
-<meta name="description" content="Sifarişlə tortlar, çatdırılma mövcuddur. Hər gün 07:00–23:00. +994 55 375 27 17.">
+<meta name="description" content="Sifarişlə tortlar və çatdırılma. Hər gün 07:00–23:00. +994 55 375 27 17.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fafafa;--ink:#111;--muted:#666;--line:#111;--accent:#ff3b5c}
 @media(prefers-color-scheme:dark){:root{--bg:#0d0d0d;--ink:#f2f2f2;--muted:#9a9a9a;--line:#f2f2f2;--accent:#ff5c78}}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",sans-serif;line-height:1.5}
-.demo{border-bottom:1px solid var(--line);text-align:center;font-size:.75rem;padding:6px 16px;text-transform:uppercase;letter-spacing:.1em}
+.mono{font-family:"Space Mono",monospace}
+.demo{border-bottom:1px solid var(--line);text-align:center;font-size:.72rem;padding:6px 16px;text-transform:uppercase;letter-spacing:.1em}
 .w{max-width:1100px;margin:0 auto;padding:0 16px}
 header{border-bottom:1px solid var(--line)}header .w{display:flex;justify-content:space-between;align-items:center;height:60px}
-.logo{font-weight:700;font-size:1.2rem;text-transform:uppercase;letter-spacing:.05em}.logo::after{content:"●";color:var(--accent);margin-left:4px}
-header a{color:var(--ink);text-decoration:none;font-weight:500}
-.hero{padding:64px 0 40px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:clamp(3rem,13vw,9rem);line-height:.9;letter-spacing:-.04em;font-weight:700;text-transform:uppercase}
+.logo{font-weight:700;font-size:1.2rem;text-transform:uppercase}.logo::after{content:"●";color:var(--accent);margin-left:4px}
+.live{display:flex;align-items:center;gap:8px;font-size:.85rem}
+.live i{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 #22c55e88;animation:pulse 1.6s infinite}
+.live.off i{background:var(--accent);animation:none}
+@keyframes pulse{to{box-shadow:0 0 0 10px #22c55e00}}
+.hero{padding:56px 0 32px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(3rem,13vw,9rem);line-height:.88;letter-spacing:-.045em;font-weight:700;text-transform:uppercase}
 .hero h1 em{font-style:normal;color:var(--accent)}
-.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;margin-top:36px;align-items:end}
-.row p{max-width:420px;color:var(--muted);font-size:1.1rem}
-.btn{background:var(--ink);color:var(--bg);text-decoration:none;padding:16px 28px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;display:inline-block}
-.btn:hover{background:var(--accent);color:#fff}
-.menu{border-bottom:1px solid var(--line)}
-.menu .item{display:grid;grid-template-columns:60px 1fr auto;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);align-items:center}
-.menu .item:last-child{border-bottom:0}
-.menu .num{color:var(--accent);font-weight:700}
-.menu h3{font-size:clamp(1.3rem,4vw,2rem);font-weight:500}
-.menu .t{color:var(--muted);text-align:right;font-size:.9rem}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-bottom:1px solid var(--line)}
-.facts div{padding:32px 16px;border-right:1px solid var(--line)}
-.facts div:last-child{border-right:0}
-.facts b{display:block;font-size:2.2rem;letter-spacing:-.02em}
-.facts span{color:var(--muted)}
-.cta{padding:72px 0;text-align:center}
-.cta a.tel{font-size:clamp(2rem,8vw,5rem);font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.03em}
-.cta a.tel:hover{color:var(--accent)}
-.cta p{color:var(--muted);margin-top:12px}
-footer{border-top:1px solid var(--line);padding:18px 16px;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;max-width:1100px;margin:0 auto}
+.ticker{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+@media(max-width:640px){.ticker{grid-template-columns:1fr}}
+.ticker div{padding:20px 16px;border-right:1px solid var(--line)}
+@media(max-width:640px){.ticker div{border-right:0;border-bottom:1px solid var(--line)}}
+.ticker div:last-child{border:0}
+.ticker small{color:var(--muted);text-transform:uppercase;font-size:.72rem;letter-spacing:.1em}
+.ticker b{display:block;font-size:1.6rem;letter-spacing:-.02em}
+.calc{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+@media(max-width:760px){.calc{grid-template-columns:1fr}}
+.calc>div{padding:40px 16px}
+.calc>div:first-child{border-right:1px solid var(--line)}
+@media(max-width:760px){.calc>div:first-child{border-right:0;border-bottom:1px solid var(--line)}}
+.calc h2{font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:-.02em;margin-bottom:20px}
+.calc label{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:18px 0 6px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.seg{display:flex;border:1px solid var(--line)}
+.seg button{flex:1;font:inherit;padding:10px;background:transparent;color:var(--ink);border:0;border-right:1px solid var(--line);cursor:pointer}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input[type=date]{font:inherit;width:100%;padding:10px;border:1px solid var(--line);background:transparent;color:var(--ink)}
+.result{display:flex;flex-direction:column;justify-content:space-between;background:var(--ink);color:var(--bg)}
+.result .kg{font-size:clamp(4rem,16vw,8rem);font-weight:700;line-height:.9;letter-spacing:-.05em}
+.result .kg span{font-size:.3em;letter-spacing:0}
+.result p{opacity:.7}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:16px 24px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-top:24px}
+.menu .item{display:grid;grid-template-columns:60px 1fr auto;gap:16px;padding:20px 16px;border-bottom:1px solid var(--line);align-items:center;max-width:1100px;margin:0 auto}
+.menu .num{color:var(--accent)}
+.menu h3{font-size:clamp(1.2rem,4vw,1.8rem);font-weight:500}
+.menu .t{color:var(--muted);font-size:.85rem;text-align:right}
+footer{padding:18px 16px;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;max-width:1100px;margin:0 auto}
 </style>
 </head>
 <body>
 <div class="demo">Nümunə (demo) səhifə — sahibinə təklif üçün</div>
-<header><div class="w"><div class="logo">Tabriz Cake</div><a href="tel:+994553752717">+994 55 375 27 17</a></div></header>
+<header><div class="w"><div class="logo">Tabriz Cake</div><div class="live mono" id="live"><i></i><span>07:00–23:00</span></div></div></header>
 <main>
-<section class="hero"><div class="w">
-<h1>Tortlar<br><em>sifarişlə</em></h1>
-<div class="row"><p>İstədiyiniz dizaynda, istədiyiniz günə. Hazırlayırıq və qapınıza çatdırırıq.</p><a class="btn" href="https://wa.me/994553752717">WhatsApp-da sifariş →</a></div>
-</div></section>
-<section class="menu"><div class="w">
-<div class="item"><span class="num">01</span><h3>Ad günü tortları</h3><span class="t">fərdi dizayn</span></div>
-<div class="item"><span class="num">02</span><h3>Uşaq tortları</h3><span class="t">sevimli qəhrəmanlar</span></div>
-<div class="item"><span class="num">03</span><h3>Toy və nişan</h3><span class="t">çoxmərtəbəli</span></div>
-<div class="item"><span class="num">04</span><h3>Bento tortlar</h3><span class="t">kiçik, şirin hədiyyə</span></div>
-</div></section>
-<section class="facts">
-<div><b>07–23</b><span>hər gün açığıq</span></div>
-<div><b>🛵</b><span>çatdırılma mövcuddur</span></div>
-<div><b>@tabrizcake.az</b><span>Instagram-da işlərimiz</span></div>
+<section class="hero"><div class="w"><h1>Tortlar<br><em>sifarişlə</em><br>qapınıza</h1></div></section>
+<section class="ticker mono">
+<div><small>Bu gün</small><b id="now">—</b></div>
+<div><small>Çatdırılma</small><b>Mövcuddur 🛵</b></div>
+<div><small>Instagram</small><b>@tabrizcake.az</b></div>
 </section>
-<section class="cta"><div class="w">
-<a class="tel" href="tel:+994553752717">055 375 27 17</a>
-<p>Zəng edin və ya yazın — tortunuzu birlikdə planlaşdıraq.</p>
-</div></section>
+<section class="calc">
+<div>
+<h2>Neçə kiloluq tort lazımdır?</h2>
+<label for="g">Qonaq sayı: <b class="mono" id="gv">12</b></label>
+<input type="range" id="g" min="4" max="120" value="12">
+<label>Növ</label>
+<div class="seg" id="kind"><button data-r=".12" aria-pressed="true">Ad günü</button><button data-r=".1">Uşaq</button><button data-r=".15">Toy</button><button data-r=".08">Bento</button></div>
+<label for="d">Tarix</label><input type="date" id="d">
+</div>
+<div class="result">
+<div><small class="mono" style="opacity:.6;text-transform:uppercase">tövsiyə olunan çəki</small>
+<div class="kg mono" id="kg">1.5<span> kq</span></div>
+<p id="sl">Təxminən 12 dilim</p></div>
+<div><a class="btn" id="go" href="#">Bu ölçüdə sifariş et →</a></div>
+</div>
+</section>
+<section class="menu">
+<div class="item"><span class="num mono">01</span><h3>Ad günü tortları</h3><span class="t">fərdi dizayn</span></div>
+<div class="item"><span class="num mono">02</span><h3>Uşaq tortları</h3><span class="t">sevimli qəhrəmanlar</span></div>
+<div class="item"><span class="num mono">03</span><h3>Toy və nişan</h3><span class="t">çoxmərtəbəli</span></div>
+<div class="item"><span class="num mono">04</span><h3>Bento tortlar</h3><span class="t">kiçik hədiyyə</span></div>
+</section>
 </main>
-<footer><span>© 2026 Tabriz Cake</span><span>Sumqayıt</span></footer>
+<footer class="mono"><span>© 2026 Tabriz Cake · Sumqayıt</span><a href="tel:+994553752717" style="color:inherit">+994 55 375 27 17</a></footer>
+<script>
+let r=.12,kind="Ad günü";const g=document.getElementById('g');
+document.querySelectorAll('#kind button').forEach(b=>b.onclick=()=>{r=+b.dataset.r;kind=b.textContent;document.querySelectorAll('#kind button').forEach(x=>x.setAttribute('aria-pressed',x===b));u()});
+function u(){const n=+g.value;document.getElementById('gv').textContent=n;const kg=Math.max(1,Math.ceil(n*r*2)/2);
+document.getElementById('kg').firstChild.nodeValue=kg.toString().replace('.',',');document.getElementById('sl').textContent=`Təxminən ${n} dilim · ${kind}`;
+const d=document.getElementById('d').value;
+document.getElementById('go').href='https://wa.me/994553752717?text='+encodeURIComponent(`Salam! ${kind} tortu istəyirəm: ~${kg} kq, ${n} nəfər${d?', tarix: '+d:''}.`)}
+g.oninput=u;document.getElementById('d').oninput=u;u();
+try{const wd=new Intl.DateTimeFormat('en-US',{weekday:'short',timeZone:'Asia/Baku'}).format(new Date());document.getElementById('now').textContent={Mon:'Bazar ertəsi',Tue:'Çərşənbə axşamı',Wed:'Çərşənbə',Thu:'Cümə axşamı',Fri:'Cümə',Sat:'Şənbə',Sun:'Bazar'}[wd];
+const h=+new Intl.DateTimeFormat('en-GB',{hour:'numeric',hourCycle:'h23',timeZone:'Asia/Baku'}).format(new Date()),o=h>=7&&h<23,l=document.getElementById('live');
+l.classList.toggle('off',!o);l.lastElementChild.textContent=o?'İndi açığıq · 23:00-a qədər':'Bağlıyıq · 07:00-da açılırıq'}catch(e){}
+</script>
 </body>
 </html>

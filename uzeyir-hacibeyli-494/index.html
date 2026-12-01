@@ -44,6 +44,13 @@ h2{font-family:"Archivo Black",sans-serif;font-size:2rem;margin-bottom:20px}
 .visit .box{padding:24px}
 .visit iframe{width:100%;height:100%;min-height:260px;border:0;border-radius:10px}
 .visit dt{font-family:"Archivo Black",sans-serif;margin-top:12px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+@media(max-width:760px){.calc{grid-template-columns:1fr}}
+.calc .box{padding:24px}
+.calc label{font-weight:600;display:block;margin:10px 0 4px}
+.calc select,.calc input{font:inherit;width:100%;padding:10px;border:3px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink)}
+.out{background:var(--pink);color:#111;text-align:center;padding:28px}
+.out b{display:block;font-family:"Archivo Black",sans-serif;font-size:clamp(3rem,12vw,5.5rem);line-height:1}
 footer{text-align:center;padding:32px 16px;font-weight:600}
 </style>
 </head>
@@ -55,7 +62,7 @@ footer{text-align:center;padding:32px 16px;font-weight:600}
 <div>
 <h1>Quyruqlu dostlar üçün <mark>hər şey!</mark></h1>
 <p>Yem, oyuncaq, qəfəs, akvarium və qulluq məhsulları — Sumqayıtda, Üzeyir Hacıbəyli küçəsində.</p>
-<a class="btn" href="#unvan">Bizə gəlin</a><a class="btn pink" href="#mehsullar">Məhsullar</a>
+<a class="btn" href="#unvan">Bizə gəlin</a><a class="btn pink" href="#yas">Yaş kalkulyatoru</a>
 </div>
 <div class="pets" aria-hidden="true"><div>🐶</div><div>🐱</div><div>🐟</div><div>🐹</div></div>
 </div></div></section>
@@ -67,6 +74,18 @@ footer{text-align:center;padding:32px 16px;font-weight:600}
 <div class="box"><span class="tag">🐶 İtlər</span><h3>Yem və aksesuar</h3><p>Qəlyanaltılar, xalta, qayış, yataq.</p></div>
 <div class="box"><span class="tag">🐠 Balıqlar</span><h3>Akvarium dünyası</h3><p>Akvarium, filtr, yem, dekor.</p></div>
 <div class="box"><span class="tag">🦜 Quşlar</span><h3>Qəfəs və dən</h3><p>Qəfəslər, dən qarışıqları, vitaminlər.</p></div>
+</div>
+</div></section>
+<section id="yas"><div class="w">
+<h2>🎂 Dostunuz insan yaşı ilə neçə yaşındadır?</h2>
+<div class="calc">
+<div class="box">
+<label for="kind">Kimdir?</label>
+<select id="kind"><option value="cat">🐱 Pişik</option><option value="dogS">🐶 Kiçik it (&lt;10 kq)</option><option value="dogM">🐕 Orta it (10–25 kq)</option><option value="dogL">🐕‍🦺 Böyük it (&gt;25 kq)</option></select>
+<label for="age">Yaşı (il)</label>
+<input id="age" type="number" min="0.5" max="25" step="0.5" value="3">
+</div>
+<div class="box out"><span>insan yaşı ilə təxminən</span><b id="res">28</b><span id="tip">yetkin dövr — balanslı yem seçin</span></div>
 </div>
 </div></section>
 <section id="unvan"><div class="w">
@@ -82,5 +101,12 @@ footer{text-align:center;padding:32px 16px;font-weight:600}
 </div></section>
 </main>
 <footer>© 2026 Zoo Mağaza · Sumqayıt</footer>
+<script>
+const k=document.getElementById('kind'),a=document.getElementById('age'),r=document.getElementById('res'),t=document.getElementById('tip');
+function calc(){const y=Math.max(0,+a.value||0),inc={cat:4,dogS:4.5,dogM:5.5,dogL:7}[k.value];
+let h=y<=1?y*15:y<=2?15+(y-1)*9:24+(y-2)*inc;r.textContent=Math.round(h);
+t.textContent=h<18?'körpə/gənc — "kitten/puppy" yemi seçin':h<55?'yetkin dövr — balanslı yem seçin':'yaşlı dövr — "senior" yemlər və vitaminlər'}
+k.onchange=a.oninput=calc;calc();
+</script>
 </body>
 </html>

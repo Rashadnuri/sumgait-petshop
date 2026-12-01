@@ -3,78 +3,97 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gülüm Gül Salonu — Sumqayıt</title>
-<meta name="description" content="Gülüm gül salonu: buketlər, toy və nişan gülləri. 20 Yanvar küçəsi 38/1, Sumqayıt. Hər gün 08:00–22:00.">
+<meta name="description" content="Gülüm gül salonu: hər münasibətə uyğun gül. 20 Yanvar küçəsi 38/1, Sumqayıt. Hər gün 08:00–22:00.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbf4f1;--ink:#3d2a2e;--muted:#8a6f73;--rose:#c4566e;--leaf:#5e7d5a;--card:#fff}
-@media(prefers-color-scheme:dark){:root{--bg:#1e1618;--ink:#f6e9ea;--muted:#c3a7ab;--rose:#e57d94;--leaf:#8fb38a;--card:#2a1f22}}
+:root{--bg:#fbf4f1;--ink:#3d2a2e;--muted:#8a6f73;--rose:#c4566e;--leaf:#5e7d5a;--card:#fff;--line:#ead9d6}
+@media(prefers-color-scheme:dark){:root{--bg:#1e1618;--ink:#f6e9ea;--muted:#c3a7ab;--rose:#e57d94;--leaf:#8fb38a;--card:#2a1f22;--line:#3d2d31}}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:Jost,sans-serif;line-height:1.7}
 .demo{background:var(--rose);color:#fff;text-align:center;font-size:.8rem;padding:6px 16px}
-.w{max-width:980px;margin:0 auto;padding:0 16px}
-header{text-align:center;padding:36px 0 8px}
-.brand{font-family:"Cormorant Garamond",serif;font-size:2.6rem;font-weight:700;letter-spacing:.04em}
-.brand i{color:var(--rose);font-weight:500}
-header nav{margin-top:6px}header nav a{color:var(--muted);text-decoration:none;margin:0 12px;font-size:.9rem;letter-spacing:.15em;text-transform:uppercase}
-.hero{text-align:center;padding:60px 0}
-.hero .flowers{font-size:4rem;letter-spacing:.2em}
-.hero h1{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:clamp(2.2rem,7vw,4rem);line-height:1.1;margin:18px 0}
-.hero p{color:var(--muted);max-width:520px;margin:0 auto 28px}
-.btn{display:inline-block;border:1.5px solid var(--rose);color:var(--rose);padding:12px 28px;text-decoration:none;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem}
-.btn.fill{background:var(--rose);color:#fff}
-.divider{text-align:center;color:var(--leaf);font-size:1.4rem;margin:20px 0}
-h2{font-family:"Cormorant Garamond",serif;font-size:2.2rem;text-align:center;margin-bottom:28px;font-weight:500}
-section{padding:48px 0}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
-.item{text-align:center}
-.item .ph{aspect-ratio:3/4;border-radius:200px 200px 12px 12px;display:grid;place-items:center;font-size:4.5rem;margin-bottom:14px}
-.item:nth-child(1) .ph{background:#f3d3da}.item:nth-child(2) .ph{background:#e3ead9}.item:nth-child(3) .ph{background:#f6e3c9}
-@media(prefers-color-scheme:dark){.item .ph{filter:brightness(.55)}}
-.item h3{font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:700}
-.item p{color:var(--muted)}
-.visit{background:var(--card);padding:40px 24px;text-align:center;border-radius:4px}
-.visit dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin:24px 0}
-.visit dt{letter-spacing:.15em;text-transform:uppercase;font-size:.78rem;color:var(--leaf)}
-.visit dd{font-family:"Cormorant Garamond",serif;font-size:1.35rem}
-iframe{width:100%;height:300px;border:0;margin-top:24px;filter:saturate(.7)}
-footer{text-align:center;color:var(--muted);padding:32px 16px;font-size:.85rem}
+.w{max-width:1000px;margin:0 auto;padding:0 16px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px;max-width:1000px;margin:0 auto;font-size:.85rem;color:var(--muted)}
+.status{display:inline-flex;align-items:center;gap:8px}.status i{width:9px;height:9px;border-radius:50%;background:var(--leaf)}
+.status.closed i{background:var(--rose)}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;padding:24px 16px 56px;max-width:1000px;margin:0 auto}
+@media(max-width:720px){.hero{grid-template-columns:1fr;text-align:center}.hero svg{max-width:260px;margin:0 auto}}
+.brand{font-family:"Cormorant Garamond",serif;font-size:1.1rem;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-style:italic;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;margin:12px 0 18px}
+.hero p{color:var(--muted);max-width:420px}
+@media(max-width:720px){.hero p{margin:0 auto}}
+.stem{stroke:var(--leaf);stroke-width:3;fill:none;stroke-dasharray:400;stroke-dashoffset:400;animation:grow 2.4s ease forwards}
+.bloom{transform-origin:center;transform-box:fill-box;transform:scale(0);animation:pop .8s ease forwards}
+@keyframes grow{to{stroke-dashoffset:0}}@keyframes pop{to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.stem,.bloom{animation:none;stroke-dashoffset:0;transform:none}}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:2.4rem;text-align:center}
+.lead{text-align:center;color:var(--muted);margin-bottom:28px}
+.occ{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:28px}
+.occ button{font:inherit;background:transparent;border:1px solid var(--rose);color:var(--rose);padding:8px 18px;cursor:pointer;letter-spacing:.05em}
+.occ button[aria-pressed=true]{background:var(--rose);color:#fff}
+.reco{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.f{background:var(--card);padding:26px;text-align:center;border-radius:120px 120px 6px 6px}
+.f .e{font-size:3rem}.f h3{font-family:"Cormorant Garamond",serif;font-size:1.6rem}
+.f p{color:var(--muted);font-size:.95rem;font-style:italic}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+@media(max-width:720px){.visit{grid-template-columns:1fr}}
+.visit dt{letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;color:var(--leaf);margin-top:14px}
+.visit dd{font-family:"Cormorant Garamond",serif;font-size:1.4rem}
+iframe{width:100%;height:300px;border:0;border-radius:150px 150px 8px 8px;filter:saturate(.7)}
+footer{text-align:center;color:var(--muted);padding:28px 16px;font-size:.85rem}
 </style>
 </head>
 <body>
 <div class="demo">Nümunə (demo) səhifə — mağaza sahibinə təklif üçün hazırlanıb</div>
-<header class="w">
-<div class="brand">Gülüm <i>gül salonu</i></div>
-<nav><a href="#buketler">Buketlər</a><a href="#unvan">Ünvan</a></nav>
-</header>
+<div class="top"><span>20 Yanvar küç. 38/1 · Sumqayıt</span><span class="status" id="st"><i></i><span>08:00–22:00</span></span></div>
 <main>
-<section class="hero w">
-<div class="flowers">🌷🌹🌸</div>
-<h1>Hər duyğunun<br>öz çiçəyi var</h1>
-<p>Ad günü, nişan, toy və ya sadəcə "səni düşünürəm" demək üçün — təzə güllərdən əl ilə yığılmış buketlər.</p>
-<a class="btn fill" href="#unvan">Bizə gəlin</a>
-</section>
-<div class="divider">❦</div>
-<section id="buketler" class="w">
-<h2>Nə hazırlayırıq</h2>
-<div class="cols">
-<div class="item"><div class="ph">💐</div><h3>Buketlər</h3><p>Qızılgül, lalə, xrizantema — istədiyiniz rəng və ölçüdə.</p></div>
-<div class="item"><div class="ph">🌿</div><h3>Toy və nişan</h3><p>Gəlin buketi, masa və zal bəzəyi, nişan səbətləri.</p></div>
-<div class="item"><div class="ph">🎁</div><h3>Hədiyyə qutuları</h3><p>Gül qutuları, şirniyyat və oyuncaqla birlikdə kompozisiyalar.</p></div>
+<section class="hero" style="border:0">
+<div>
+<div class="brand">Gülüm · gül salonu</div>
+<h1>Hər duyğunun öz çiçəyi var</h1>
+<p>Nə demək istədiyinizi bizə deyin — biz onu güllərlə deyək. Təzə güllər, əl ilə yığılmış buketlər, hər gün səhər 8-dən axşam 10-a qədər.</p>
 </div>
+<svg viewBox="0 0 300 320" aria-hidden="true">
+<path class="stem" d="M150 320 C150 240 120 200 110 120"/>
+<path class="stem" d="M150 320 C155 250 190 200 200 110" style="animation-delay:.3s"/>
+<path class="stem" d="M150 320 C150 260 150 190 152 70" style="animation-delay:.6s"/>
+<path class="stem" d="M135 260 q-30 -10 -40 -40 q30 5 40 40" style="animation-delay:1s"/>
+<g class="bloom" style="animation-delay:1.6s"><circle cx="110" cy="112" r="26" fill="#e88aa0"/><circle cx="110" cy="112" r="12" fill="#c4566e"/></g>
+<g class="bloom" style="animation-delay:1.9s"><circle cx="200" cy="102" r="22" fill="#f2c3a5"/><circle cx="200" cy="102" r="9" fill="#d9895b"/></g>
+<g class="bloom" style="animation-delay:2.2s"><ellipse cx="152" cy="52" rx="20" ry="28" fill="#c4566e"/><ellipse cx="152" cy="58" rx="10" ry="16" fill="#9c3a52"/></g>
+</svg>
 </section>
-<section id="unvan" class="w">
+<section id="secim" class="w">
+<h2>Münasibəti seçin</h2>
+<p class="lead">Hansı gül nə deyir — seçin, sizə uyğun buketi təklif edək.</p>
+<div class="occ" id="occ"></div>
+<div class="reco" id="reco"></div>
+</section>
+<section class="w">
 <div class="visit">
-<h2>Bizi ziyarət edin</h2>
 <dl>
-<div><dt>Ünvan</dt><dd>20 Yanvar küçəsi 38/1, Sumqayıt</dd></div>
-<div><dt>İş saatları</dt><dd>Hər gün 08:00 – 22:00</dd></div>
-<div><dt>Telefon</dt><dd>+994 55 ··· ·· ·· <small>(əlavə ediləcək)</small></dd></div>
+<h2 style="text-align:left">Bizə gəlin</h2>
+<dt>Ünvan</dt><dd>20 Yanvar küçəsi 38/1, Sumqayıt</dd>
+<dt>İş saatları</dt><dd>Hər gün 08:00 – 22:00</dd>
+<dt>Telefon</dt><dd>+994 55 ··· ·· ·· <small>(əlavə ediləcək)</small></dd>
 </dl>
 <iframe loading="lazy" title="Xəritə" src="https://maps.google.com/maps?q=20%20Yanvar%2038%2F1%2C%20Sumqay%C4%B1t&output=embed"></iframe>
 </div>
 </section>
 </main>
 <footer>© 2026 Gülüm gül salonu · Sumqayıt</footer>
+<script>
+const O={"Sevgi":[["🌹","Qırmızı qızılgül","“Səni sevirəm” — ən klassik etiraf."],["🌷","Çəhrayı lalə","Zərif, təzə başlanğıc."],["💐","Pion","Romantika və xoşbəxtlik."]],
+"Ad günü":[["🌻","Günəbaxan","Gülüş və enerji."],["🌼","Gerbera","Rəngarəng, şən əhval."],["💐","Qarışıq buket","Hər rəngdən bir sevinc."]],
+"Ana / bacı":[["🌸","Xrizantema","Hörmət və qayğı."],["🌷","Ağ lalə","Təmiz, səmimi minnətdarlıq."],["🌹","Çəhrayı qızılgül","“Sağ ol” demənin incə yolu."]],
+"Üzr istəmək":[["🤍","Ağ qızılgül","Səmimiyyət və barışıq."],["💜","Lavanda","Sakitlik, anlayış."],["🌷","Bənövşəyi lalə","“Səni itirmək istəmirəm”."]],
+"Təbrik / iş":[["🌿","Orxideya","Uğur və zəriflik."],["🌼","Ağ-yaşıl kompozisiya","Ciddi, şık və təmiz."],["🪴","Dibçək gülü","Uzunömürlü hədiyyə."]]};
+const occ=document.getElementById('occ'),reco=document.getElementById('reco');let cur="Sevgi";
+function r(){occ.innerHTML='';Object.keys(O).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.setAttribute('aria-pressed',k===cur);b.onclick=()=>{cur=k;r()};occ.appendChild(b)});
+reco.innerHTML=O[cur].map(([e,n,d])=>`<div class="f"><div class="e">${e}</div><h3>${n}</h3><p>${d}</p></div>`).join('')}r();
+try{const h=+new Intl.DateTimeFormat('en-GB',{hour:'numeric',hourCycle:'h23',timeZone:'Asia/Baku'}).format(new Date());const st=document.getElementById('st');
+const open=h>=8&&h<22;st.classList.toggle('closed',!open);st.lastElementChild.textContent=open?'İndi açığıq · 22:00-a qədər':'Bağlıyıq · səhər 08:00-da açılırıq'}catch(e){}
+</script>
 </body>
 </html>
