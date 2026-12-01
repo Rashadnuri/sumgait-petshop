@@ -2,54 +2,85 @@
 <html lang="az">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zoo Mağaza Sumqayıt — Üzeyir Hacıbəyli küçəsi 494</title>
-<meta name="description" content="Sumqayıtda zoomağaza: pişik və it yemləri, akvarium, quş, aksesuarlar. Üzeyir Hacıbəyli küçəsi 494.">
-<link rel="stylesheet" href="../style.css">
+<title>Zoo Mağaza — Üzeyir Hacıbəyli 494, Sumqayıt</title>
+<meta name="description" content="Sumqayıtda zoomağaza: pişik, it, balıq, quş üçün yem və aksesuarlar. Üzeyir Hacıbəyli küçəsi 494.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff3c4;--ink:#111;--blue:#2f6bff;--pink:#ff7aa8;--green:#2ec27e;--card:#fff;--shadow:#111}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1a12;--ink:#fff7d6;--blue:#6f97ff;--pink:#ff8fb6;--green:#4fd897;--card:#2a271b;--shadow:#000}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Archivo,sans-serif;line-height:1.55}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font-size:.8rem;padding:6px 16px}
+.w{max-width:1060px;margin:0 auto;padding:0 16px}
+.box{background:var(--card);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--shadow);border-radius:14px}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+.logo{font-family:"Archivo Black",sans-serif;font-size:1.5rem}
+.logo span{background:var(--blue);color:#fff;padding:0 8px;border-radius:6px}
+.btn{display:inline-block;font-family:"Archivo Black",sans-serif;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--shadow);border-radius:12px;padding:10px 18px;text-decoration:none;color:#111;background:var(--green);transition:transform .1s;margin:4px}
+.btn:active{transform:translate(4px,4px);box-shadow:none}
+.btn.pink{background:var(--pink)}
+.hero{padding:40px 0 56px}
+.hero .box{padding:40px 28px;display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+@media(max-width:760px){.hero .box{grid-template-columns:1fr;text-align:center}}
+.hero h1{font-family:"Archivo Black",sans-serif;font-size:clamp(2.2rem,7vw,4.2rem);line-height:1}
+.hero h1 mark{background:var(--pink);color:#111;padding:0 6px}
+.hero p{font-size:1.15rem;margin:18px 0 24px}
+.pets{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pets div{aspect-ratio:1;border:3px solid var(--ink);border-radius:14px;display:grid;place-items:center;font-size:3.4rem}
+.pets div:nth-child(1){background:var(--blue)}.pets div:nth-child(2){background:var(--pink)}.pets div:nth-child(3){background:var(--green)}.pets div:nth-child(4){background:#ffd23f}
+section{padding:40px 0}
+h2{font-family:"Archivo Black",sans-serif;font-size:2rem;margin-bottom:20px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.cats .box{padding:22px}
+.cats h3{font-family:"Archivo Black",sans-serif;font-size:1.2rem;margin:8px 0 4px}
+.tag{display:inline-block;font-weight:600;font-size:.8rem;border:2px solid var(--ink);border-radius:999px;padding:2px 10px;background:var(--bg)}
+.marquee{overflow:hidden;border-block:3px solid var(--ink);background:var(--blue);color:#fff;font-family:"Archivo Black",sans-serif;padding:12px 0;white-space:nowrap}
+.marquee span{display:inline-block;animation:m 18s linear infinite}
+@keyframes m{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee span{animation:none}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.visit{grid-template-columns:1fr}}
+.visit .box{padding:24px}
+.visit iframe{width:100%;height:100%;min-height:260px;border:0;border-radius:10px}
+.visit dt{font-family:"Archivo Black",sans-serif;margin-top:12px}
+footer{text-align:center;padding:32px 16px;font-weight:600}
+</style>
 </head>
 <body>
-<div class="demo">Bu, nümunə (demo) səhifədir — mağaza sahibinə təklif üçün hazırlanıb.</div>
-<header><div class="wrap">
-<a class="logo" href="#">🐾 Zoo<span>Mağaza</span></a>
-<nav><a href="#mehsullar">Məhsullar</a><a href="#niye-biz">Niyə biz</a><a href="#elaqe">Əlaqə</a><a class="cta" href="#elaqe">Zəng et</a></nav>
-</div></header>
-
+<div class="demo">Nümunə (demo) səhifə — mağaza sahibinə təklif üçün hazırlanıb</div>
+<header><div class="w"><div class="logo">ZOO <span>MAĞAZA</span></div><a class="btn" href="#unvan">Ünvan</a></div></header>
 <main>
-<section class="hero"><div class="wrap">
-<div class="emoji">🐶🐱🐠🦜</div>
-<h1>Sevimli dostunuz üçün<br>hər şey bir yerdə</h1>
-<p>Sumqayıtda keyfiyyətli yemlər, aksesuarlar, akvarium və qulluq məhsulları. Üzeyir Hacıbəyli küçəsi 494 ünvanında sizi gözləyirik.</p>
-<div class="btns"><a class="cta" href="#elaqe">📞 Telefon nömrəsi</a><a class="cta alt" href="#elaqe">WhatsApp ilə sifariş</a></div>
+<section class="hero"><div class="w"><div class="box">
+<div>
+<h1>Quyruqlu dostlar üçün <mark>hər şey!</mark></h1>
+<p>Yem, oyuncaq, qəfəs, akvarium və qulluq məhsulları — Sumqayıtda, Üzeyir Hacıbəyli küçəsində.</p>
+<a class="btn" href="#unvan">Bizə gəlin</a><a class="btn pink" href="#mehsullar">Məhsullar</a>
+</div>
+<div class="pets" aria-hidden="true"><div>🐶</div><div>🐱</div><div>🐟</div><div>🐹</div></div>
+</div></div></section>
+<div class="marquee"><span>🦴 YEMLƏR · 🎾 OYUNCAQLAR · 🐠 AKVARİUM · 🦜 QUŞLAR · 🐹 GƏMİRİCİLƏR · 🧴 QULLUQ · 🦴 YEMLƏR · 🎾 OYUNCAQLAR · 🐠 AKVARİUM · 🦜 QUŞLAR · 🐹 GƏMİRİCİLƏR · 🧴 QULLUQ ·&nbsp;</span></div>
+<section id="mehsullar"><div class="w">
+<h2>Nə tapacaqsınız?</h2>
+<div class="cats">
+<div class="box"><span class="tag">🐱 Pişiklər</span><h3>Yem və qum</h3><p>Quru, yaş yemlər, pişik qumu, cızma taxtası.</p></div>
+<div class="box"><span class="tag">🐶 İtlər</span><h3>Yem və aksesuar</h3><p>Qəlyanaltılar, xalta, qayış, yataq.</p></div>
+<div class="box"><span class="tag">🐠 Balıqlar</span><h3>Akvarium dünyası</h3><p>Akvarium, filtr, yem, dekor.</p></div>
+<div class="box"><span class="tag">🦜 Quşlar</span><h3>Qəfəs və dən</h3><p>Qəfəslər, dən qarışıqları, vitaminlər.</p></div>
+</div>
 </div></section>
-
-<section id="mehsullar"><div class="wrap">
-<h2>Məhsullarımız</h2>
-<div class="grid">
-<div class="card"><div class="ic">🐱</div><h3>Pişiklər üçün</h3><p>Quru və yaş yemlər, qum, oyuncaqlar, cızma taxtaları.</p></div>
-<div class="card"><div class="ic">🐶</div><h3>İtlər üçün</h3><p>Yemlər, qəlyanaltılar, xalta, qayış, yataq və geyimlər.</p></div>
-<div class="card"><div class="ic">🐠</div><h3>Akvarium</h3><p>Akvariumlar, filtrlər, balıq yemi, dekorlar.</p></div>
-<div class="card"><div class="ic">🦜</div><h3>Quşlar və gəmiricilər</h3><p>Qəfəslər, dən qarışıqları, vitaminlər.</p></div>
-</div></div></section>
-
-<section id="niye-biz"><div class="wrap">
-<h2>Niyə bizi seçirlər?</h2>
-<div class="grid">
-<div class="card"><div class="ic">✅</div><h3>Orijinal məhsul</h3><p>Etibarlı brendlər, son istifadə tarixinə nəzarət.</p></div>
-<div class="card"><div class="ic">💬</div><h3>Pulsuz məsləhət</h3><p>Heyvanınıza uyğun yemi birlikdə seçək.</p></div>
-<div class="card"><div class="ic">🚚</div><h3>Sumqayıt daxili çatdırılma</h3><p>Zəng edin və ya WhatsApp-a yazın, qapınıza gətirək.</p></div>
-</div></div></section>
-
-<section id="elaqe"><div class="wrap">
-<h2>Əlaqə</h2>
-<div class="info">
-<div class="card"><dl>
-<dt>Ünvan</dt><dd>Üzeyir Hacıbəyli küçəsi 494, Sumqayıt</dd>
-<dt>Telefon</dt><dd><a href="#elaqe">Telefon nömrəsi</a></dd>
-<dt>İş saatları</dt><dd>Hər gün 09:00 – 21:00 <em>(dəqiqləşdiriləcək)</em></dd>
-</dl><p style="margin-top:16px"><a class="cta" href="#elaqe">Zəng et</a></p></div>
-<iframe class="map" loading="lazy" title="Xəritə" src="https://maps.google.com/maps?q=%C3%9Czeyir%20Hac%C4%B1b%C9%99yli%20494%2C%20Sumqay%C4%B1t&output=embed"></iframe>
-</div></div></section>
+<section id="unvan"><div class="w">
+<h2>Haradayıq?</h2>
+<div class="visit">
+<div class="box"><dl>
+<dt>📍 Ünvan</dt><dd>Üzeyir Hacıbəyli küçəsi 494, Sumqayıt, AZ5001</dd>
+<dt>📞 Telefon</dt><dd>əlavə ediləcək</dd>
+<dt>🕘 İş saatları</dt><dd>əlavə ediləcək</dd>
+</dl></div>
+<div class="box" style="padding:8px"><iframe loading="lazy" title="Xəritə" src="https://maps.google.com/maps?q=%C3%9Czeyir%20Hac%C4%B1b%C9%99yli%20494%2C%20Sumqay%C4%B1t&output=embed"></iframe></div>
+</div>
+</div></section>
 </main>
-
-<footer><div class="wrap">© 2026 Zoo Mağaza Sumqayıt · Üzeyir Hacıbəyli küçəsi 494</div></footer>
-<a class="wa" href="#elaqe">💬 WhatsApp</a>
-</body></html>
+<footer>© 2026 Zoo Mağaza · Sumqayıt</footer>
+</body>
+</html>
